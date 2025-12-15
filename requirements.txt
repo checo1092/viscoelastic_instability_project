@@ -1,0 +1,10 @@
+the_well[benchmark]
+
+# Common
+numpy
+matplotlib
+pyyaml
+tqdm
+
+# PyTorch
+torch
